@@ -1,6 +1,9 @@
 # Lezzet Durağı
 
-Türkçe ürün araması ve etkileşimli sepet içeren restoran menüsü. HTML, CSS ve JavaScript ile geliştirildi. [Canlı demo](https://luh4thagod.github.io/my-first-project/) · [Mobil görünüm](mobile.jpg)
+[Tek dosyalık demoyu indir](https://github.com/Luh4thaGod/my-first-project/releases/download/v1.0.0/my-first-project.html) · HTML dosyasını tarayıcıda açman yeterli.
+
+
+Türkçe ürün araması ve etkileşimli sepet içeren restoran menüsü. HTML, CSS ve JavaScript ile geliştirildi. [Mobil görünüm](mobile.jpg)
 
 ![Lezzet Durağı menüsü](preview.jpg)
 
@@ -23,4 +26,3 @@ Bu bir arayüz demosudur. Sipariş göndermez, kart bilgisi istemez ve ödeme al
 Depoyu indirin ve [Projem/index.html](Projem/index.html) dosyasını tarayıcıda açın. Kurulum gerekmez.
 
 Bu öğrenme projesini yapay zekâ desteğiyle geliştirdim. Kategori filtreleme, ürün adedi ve toplam hesaplama akışlarını masaüstü ve telefon genişliğinde tarayıcı testleriyle kontrol ettim.
-
